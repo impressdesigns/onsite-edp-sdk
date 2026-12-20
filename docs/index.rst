@@ -1,10 +1,11 @@
-ShopWorks OnSite EDP generator
-==============================
+idi-onsite-edp-sdk
+==================
 
-ShopWorks OnSite EDP generator
+Build `OnSite EDP <https://www.shopworkshelp.com/index.php?solution_id=1037>`_ documents as validated
+models and write them out as EDP text.
 
-ShopWorks Docs
---------------
+EDP reference
+-------------
 
 .. toctree::
    :maxdepth: 1

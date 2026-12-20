@@ -1,7 +1,7 @@
 [project]
 name = "idi-onsite-edp-sdk"
 version = "0.3.0"
-description = "ShopWorks OnSite EDP generator"
+description = "OnSite EDP generator"
 authors = [
     { name = "Bradley Reynolds", email = "bradley.reynolds@impressdesigns.com" },
 ]

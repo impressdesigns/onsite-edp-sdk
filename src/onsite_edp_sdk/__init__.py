@@ -1,4 +1,4 @@
-"""ShopWorks OnSite EDP generation."""
+"""OnSite EDP generation."""
 
 from .models import (
     Contact,
